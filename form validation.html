@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Real time validation using js</h1>
+    <hr>
+    <form action="" id="loginForm" onsubmit="validate(event)">
+        <fieldset>
+            <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+            </div>
+            
+            <div>
+                <label for="password">password:</label>
+                <input type="password" id="password" name="password" minlength="8">
+            </div>
+
+            <div>
+                <label for="age">age:</label>
+                <input type="number" id="age" name="age" minlength="12" max="50">
+            </div>
+
+            <div>
+                <label for="button">button:</label>
+                <input type="button" id="button" name="button" minlength="">
+            </div>
+
+            <button type="submit">Login</button>
+            <!-- Div for displaying validation messages -->
+            <div id="message"></div>
+
+        </fieldset>
+    </form>
+</body>
+</html>
